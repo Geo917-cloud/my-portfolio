@@ -14,8 +14,6 @@
     </script>
     <style>
         body { background-color: #0b1120; color: #f8fafc; }
-        
-        /* SHARED TECH BACKGROUND */
         .tech-bg {
             background-image: linear-gradient(to right, rgba(11, 17, 32, 0.95), rgba(11, 17, 32, 0.8)), url('https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=2070&auto=format&fit=crop');
             background-size: cover;
@@ -34,6 +32,7 @@
                     <a href="index.html" class="text-2xl font-bold tracking-tight">George <span class="text-primary">William</span></a>
                     <p class="text-xs text-textMuted tracking-widest uppercase mt-1">Full Stack Developer</p>
                 </div>
+                <!-- Desktop Menu -->
                 <div class="hidden md:block">
                     <div class="ml-10 flex items-baseline space-x-8">
                         <a href="index.html" class="text-primary font-medium">Home</a>
@@ -44,42 +43,60 @@
                         <a href="contact.html" class="bg-primary hover:bg-blue-600 text-white px-6 py-2 rounded-md font-medium transition">Hire Me</a>
                     </div>
                 </div>
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden flex items-center">
+                    <button onclick="toggleMenu()" class="text-slate-300 hover:text-white focus:outline-none">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden bg-darkBg border-b border-slate-800">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="index.html" class="block px-3 py-2 rounded-md text-base font-medium text-primary bg-slate-800">Home</a>
+                <a href="about.html" class="block px-3 py-2 rounded-md text-base font-medium text-slate-300 hover:text-white hover:bg-slate-800">About</a>
+                <a href="services.html" class="block px-3 py-2 rounded-md text-base font-medium text-slate-300 hover:text-white hover:bg-slate-800">Services</a>
+                <a href="projects.html" class="block px-3 py-2 rounded-md text-base font-medium text-slate-300 hover:text-white hover:bg-slate-800">Projects</a>
+                <a href="contact.html" class="block px-3 py-2 rounded-md text-base font-medium text-slate-300 hover:text-white hover:bg-slate-800">Contact</a>
+                <a href="contact.html" class="block px-3 py-2 mt-4 rounded-md text-base font-medium text-white bg-primary text-center">Hire Me</a>
             </div>
         </div>
     </nav>
 
     <!-- HERO SECTION -->
-    <section class="tech-bg flex-grow flex items-center pt-20">
+    <section class="tech-bg flex-grow flex items-center pt-24 pb-12">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
-            <div class="grid md:grid-cols-2 gap-12 items-center">
-                <div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                <div class="text-center md:text-left">
                     <p class="text-primary font-semibold text-lg mb-2">Hello, I'm</p>
                     <h1 class="text-5xl md:text-6xl font-bold leading-tight mb-4">
                         George William <br>
-                        <span class="text-4xl md:text-5xl">Full Stack Developer</span>
+                        <span class="text-3xl md:text-5xl">Full Stack Developer</span>
                     </h1>
-                    <p class="text-textMuted text-lg mb-8 max-w-lg">
+                    <p class="text-textMuted text-lg mb-8 max-w-lg mx-auto md:mx-0">
                         I build exceptional digital experiences for businesses in Nairobi, Kenya and around the world.
                     </p>
-                    <div class="flex space-x-4">
-                        <a href="projects.html" class="bg-primary hover:bg-blue-600 text-white px-6 py-3 rounded-md font-medium transition flex items-center">
+                    <!-- Buttons Stack on Mobile -->
+                    <div class="flex flex-col sm:flex-row justify-center md:justify-start space-y-4 sm:space-y-0 sm:space-x-4">
+                        <a href="projects.html" class="bg-primary hover:bg-blue-600 text-white px-6 py-3 rounded-md font-medium transition flex items-center justify-center">
                             View My Work <i class="fa-solid fa-arrow-right ml-2"></i>
                         </a>
-                        <a href="contact.html" class="border border-slate-600 hover:border-slate-400 px-6 py-3 rounded-md font-medium transition flex items-center bg-darkBg/50 backdrop-blur-sm">
+                        <a href="contact.html" class="border border-slate-600 hover:border-slate-400 px-6 py-3 rounded-md font-medium transition flex items-center justify-center bg-darkBg/50 backdrop-blur-sm">
                             <i class="fa-regular fa-envelope mr-2"></i> Contact Me
                         </a>
                     </div>
                 </div>
-                <div class="hidden md:flex justify-center relative">
-                    <!-- PLACEHOLDER FOR YOUR PHOTO -->
-                    <img src="george.png" alt="George William" class="rounded-2xl shadow-2xl object-cover h-[500px] w-[400px] border border-slate-700">
+                <!-- Photo -->
+                <div class="flex justify-center relative mt-8 md:mt-0">
+                    <img src="george.png" alt="George William" class="rounded-2xl shadow-2xl object-cover h-[400px] md:h-[500px] w-full max-w-[350px] md:max-w-[400px] border border-slate-700">
                 </div>
             </div>
             
-            <!-- TRUSTED BY (TOOLS) -->
-            <div class="mt-20 pb-10">
+            <!-- TOOLS -->
+            <div class="mt-20 pb-10 text-center md:text-left">
                 <p class="text-sm text-textMuted mb-4">Tools I use</p>
-                <div class="flex flex-wrap gap-8 items-center opacity-70 grayscale">
+                <div class="flex flex-wrap justify-center md:justify-start gap-6 items-center opacity-70 grayscale">
                     <span class="text-xl font-bold flex items-center"><i class="fa-brands fa-react text-2xl mr-2 text-blue-400"></i> React</span>
                     <span class="text-xl font-bold flex items-center"><i class="fa-brands fa-node-js text-2xl mr-2 text-green-500"></i> Node.js</span>
                     <span class="text-xl font-bold flex items-center"><i class="fa-brands fa-python text-2xl mr-2 text-yellow-400"></i> Python</span>
@@ -96,12 +113,20 @@
                 <a href="index.html" class="text-xl font-bold tracking-tight">George <span class="text-primary">William</span></a>
                 <p class="text-sm text-textMuted mt-4">&copy; 2024 George William. All rights reserved.</p>
             </div>
-            <div class="flex space-x-4">
+            <div class="flex space-x-4 mt-4 md:mt-0">
                 <a href="#" class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center text-slate-300 hover:text-white hover:bg-primary transition"><i class="fa-brands fa-linkedin-in"></i></a>
                 <a href="#" class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center text-slate-300 hover:text-white hover:bg-primary transition"><i class="fa-brands fa-github"></i></a>
                 <a href="#" class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center text-slate-300 hover:text-white hover:bg-primary transition"><i class="fa-brands fa-twitter"></i></a>
             </div>
         </div>
     </footer>
+
+    <!-- Mobile Menu Script -->
+    <script>
+        function toggleMenu() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        }
+    </script>
 </body>
 </html>
