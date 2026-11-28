@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | George William</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: { extend: { fontFamily: { sans: ['Inter', 'sans-serif'] }, colors: { darkBg: '#0b1120', cardBg: '#1e293b', primary: '#3b82f6', textMuted: '#94a3b8' } } }
+        }
+    </script>
+    <style>
+        body { background-color: #0b1120; color: #f8fafc; }
+        
+        /* SHARED TECH BACKGROUND */
+        .tech-bg {
+            background-image: linear-gradient(to right, rgba(11, 17, 32, 0.95), rgba(11, 17, 32, 0.8)), url('https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=2070&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+    </style>
+</head>
+<body class="antialiased flex flex-col min-h-screen">
+
+    <!-- NAVBAR -->
+    <nav class="fixed w-full z-50 bg-darkBg/90 backdrop-blur-md border-b border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <div class="flex-shrink-0">
+                    <a href="index.html" class="text-2xl font-bold tracking-tight">George <span class="text-primary">William</span></a>
+                    <p class="text-xs text-textMuted tracking-widest uppercase mt-1">Full Stack Developer</p>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="index.html" class="hover:text-primary transition">Home</a>
+                        <a href="about.html" class="hover:text-primary transition">About</a>
+                        <a href="services.html" class="hover:text-primary transition">Services</a>
+                        <a href="projects.html" class="text-primary font-medium">Projects</a>
+                        <a href="contact.html" class="hover:text-primary transition">Contact</a>
+                        <a href="contact.html" class="bg-primary hover:bg-blue-600 text-white px-6 py-2 rounded-md font-medium transition">Hire Me</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- PROJECTS SECTION -->
+    <section class="tech-bg py-32 flex-grow">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="mb-12">
+                <p class="text-primary font-semibold tracking-wider mb-2 uppercase text-sm">Portfolio</p>
+                <h2 class="text-3xl md:text-4xl font-bold">Featured Projects</h2>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Project 1: School Management System -->
+                <div class="bg-cardBg/90 backdrop-blur-sm rounded-xl overflow-hidden border border-slate-700/50 group">
+                    <div class="h-48 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?q=80&w=2022&auto=format&fit=crop" alt="School Management System" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">School Management System</h3>
+                        <!-- REPLACE # WITH YOUR PROJECT URL -->
+                        <a href="#" class="text-sm text-primary hover:underline flex items-center mb-3">View Project <i class="fa-solid fa-arrow-up-right-from-square ml-2 text-xs"></i></a>
+                        <div class="flex flex-wrap gap-2 mt-4">
+                            <span class="text-xs bg-slate-800 text-textMuted px-3 py-1 rounded-full">React</span>
+                            <span class="text-xs bg-slate-800 text-textMuted px-3 py-1 rounded-full">Node.js</span>
+                            <span class="text-xs bg-slate-800 text-textMuted px-3 py-1 rounded-full">MySQL</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="bg-cardBg/90 backdrop-blur-sm rounded-xl overflow-hidden border border-slate-700/50 group">
+                    <div class="h-48 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=2070&auto=format&fit=crop" alt="Project 2" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Project Name Two</h3>
+                        <a href="#" class="text-sm text-primary hover:underline flex items-center mb-3">View Project <i class="fa-solid fa-arrow-up-right-from-square ml-2 text-xs"></i></a>
+                        <div class="flex flex-wrap gap-2 mt-4">
+                            <span class="text-xs bg-slate-800 text-textMuted px-3 py-1 rounded-full">Tech 1</span>
+                            <span class="text-xs bg-slate-800 text-textMuted px-3 py-1 rounded-full">Tech 2</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="bg-cardBg/90 backdrop-blur-sm rounded-xl overflow-hidden border border-slate-700/50 group">
+                    <div class="h-48 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=2015&auto=format&fit=crop" alt="Project 3" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Project Name Three</h3>
+                        <a href="#" class="text-sm text-primary hover:underline flex items-center mb-3">View Project <i class="fa-solid fa-arrow-up-right-from-square ml-2 text-xs"></i></a>
+                        <div class="flex flex-wrap gap-2 mt-4">
+                            <span class="text-xs bg-slate-800 text-textMuted px-3 py-1 rounded-full">Tech 1</span>
+                            <span class="text-xs bg-slate-800 text-textMuted px-3 py-1 rounded-full">Tech 2</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-darkBg py-8 border-t border-slate-800 mt-auto">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center">
+            <div class="mb-4 md:mb-0 text-center md:text-left">
+                <a href="index.html" class="text-xl font-bold tracking-tight">George <span class="text-primary">William</span></a>
+                <p class="text-sm text-textMuted mt-4">&copy; 2024 George William. All rights reserved.</p>
+            </div>
+            <div class="flex space-x-4">
+                <a href="#" class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center text-slate-300 hover:text-white hover:bg-primary transition"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="#" class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center text-slate-300 hover:text-white hover:bg-primary transition"><i class="fa-brands fa-github"></i></a>
+                <a href="#" class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center text-slate-300 hover:text-white hover:bg-primary transition"><i class="fa-brands fa-twitter"></i></a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

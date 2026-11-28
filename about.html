@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me | George William</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: { extend: { fontFamily: { sans: ['Inter', 'sans-serif'] }, colors: { darkBg: '#0b1120', cardBg: '#1e293b', primary: '#3b82f6', textMuted: '#94a3b8' } } }
+        }
+    </script>
+    <style>
+        body { background-color: #0b1120; color: #f8fafc; }
+        
+        /* SHARED TECH BACKGROUND */
+        .tech-bg {
+            background-image: linear-gradient(to right, rgba(11, 17, 32, 0.95), rgba(11, 17, 32, 0.8)), url('https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=2070&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+    </style>
+</head>
+<body class="antialiased flex flex-col min-h-screen">
+
+    <!-- NAVBAR -->
+    <nav class="fixed w-full z-50 bg-darkBg/90 backdrop-blur-md border-b border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <div class="flex-shrink-0">
+                    <a href="index.html" class="text-2xl font-bold tracking-tight">George <span class="text-primary">William</span></a>
+                    <p class="text-xs text-textMuted tracking-widest uppercase mt-1">Full Stack Developer</p>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="index.html" class="hover:text-primary transition">Home</a>
+                        <a href="about.html" class="text-primary font-medium">About</a>
+                        <a href="services.html" class="hover:text-primary transition">Services</a>
+                        <a href="projects.html" class="hover:text-primary transition">Projects</a>
+                        <a href="contact.html" class="hover:text-primary transition">Contact</a>
+                        <a href="contact.html" class="bg-primary hover:bg-blue-600 text-white px-6 py-2 rounded-md font-medium transition">Hire Me</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ABOUT SECTION -->
+    <section class="tech-bg py-32 flex-grow">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-16">
+                <div>
+                    <p class="text-primary font-semibold tracking-wider mb-2 uppercase text-sm">About Me</p>
+                    <h2 class="text-3xl md:text-4xl font-bold mb-6">Building Solutions That Make an Impact</h2>
+                    <p class="text-slate-300 mb-8 leading-relaxed">
+                        I'm a passionate Full Stack Developer based in Nairobi, Kenya. I specialize in building scalable web applications using modern technologies. With a strong eye for design and a love for clean code, I help businesses bring their ideas to life.
+                    </p>
+                    
+                    <div class="grid grid-cols-2 gap-6 mb-10">
+                        <div class="flex items-center text-sm text-slate-300"><i class="fa-regular fa-circle-check text-primary mr-3 text-lg"></i> 2+ Years of Experience</div>
+                        <div class="flex items-center text-sm text-slate-300"><i class="fa-regular fa-circle-check text-primary mr-3 text-lg"></i> Available for Freelance</div>
+                        <div class="flex items-center text-sm text-slate-300"><i class="fa-regular fa-circle-check text-primary mr-3 text-lg"></i> 4+ Projects Completed</div>
+                        <div class="flex items-center text-sm text-slate-300"><i class="fa-regular fa-circle-check text-primary mr-3 text-lg"></i> Clients Worldwide</div>
+                    </div>
+                    
+                    <!-- REPLACE '#' WITH YOUR CV LINK -->
+                    <a href="#" class="bg-primary hover:bg-blue-600 text-white px-6 py-3 rounded-md font-medium transition inline-flex items-center">
+                        Download CV <i class="fa-solid fa-download ml-2"></i>
+                    </a>
+                </div>
+
+                <!-- CONTACT INFO CARD -->
+                <div class="bg-cardBg/90 backdrop-blur-sm p-8 rounded-xl border border-slate-700/50 shadow-lg h-fit">
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <div class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center text-primary mr-4 shrink-0"><i class="fa-solid fa-location-dot"></i></div>
+                            <div><p class="text-sm text-textMuted">Location</p><p class="font-medium">Nairobi, Kenya</p></div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center text-primary mr-4 shrink-0"><i class="fa-regular fa-envelope"></i></div>
+                            <div><p class="text-sm text-textMuted">Email</p><p class="font-medium">gw990331@gmail.com</p></div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center text-primary mr-4 shrink-0"><i class="fa-solid fa-phone"></i></div>
+                            <div><p class="text-sm text-textMuted">Phone</p><p class="font-medium">0742429072</p></div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center text-primary mr-4 shrink-0"><i class="fa-solid fa-globe"></i></div>
+                            <div><p class="text-sm text-textMuted">Languages</p><p class="font-medium">English</p></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-darkBg py-8 border-t border-slate-800 mt-auto">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center">
+            <div class="mb-4 md:mb-0 text-center md:text-left">
+                <a href="index.html" class="text-xl font-bold tracking-tight">George <span class="text-primary">William</span></a>
+                <p class="text-sm text-textMuted mt-4">&copy; 2024 George William. All rights reserved.</p>
+            </div>
+            <div class="flex space-x-4">
+                <a href="#" class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center text-slate-300 hover:text-white hover:bg-primary transition"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="#" class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center text-slate-300 hover:text-white hover:bg-primary transition"><i class="fa-brands fa-github"></i></a>
+                <a href="#" class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center text-slate-300 hover:text-white hover:bg-primary transition"><i class="fa-brands fa-twitter"></i></a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
